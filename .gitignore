@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+*.swp
+
+# Secrets / local config
+.env
+.env.*
+*.local
+secrets/
+**/Secrets.plist
+
+# Swift / Xcode
+.build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+.swiftpm/xcode/
+Package.resolved
+
+# Arduino build artifacts
+hardware/firmware/**/build/
+*.hex
+*.elf
+
+# Python (tooling/scripts)
+__pycache__/
+*.pyc
+.venv/
+
+# Logs / local data
+*.log
+data/local/
